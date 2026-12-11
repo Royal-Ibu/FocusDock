@@ -12,17 +12,21 @@ The project combines custom PCB design in KiCad, enclosure design in SOLIDWORKS,
 
 ## Renders
 
-### PCB Design
+### Schematic
+<img width="1476" height="767" alt="Screenshot 2026-12-11 125143" src="https://github.com/user-attachments/assets/58906d32-7fae-4bc0-9067-e49e310536af" />
 
-![FocusDock PCB Layout](images/focusdock-pcb.png)
+
+### PCB Design
+<img width="1227" height="807" alt="image" src="https://github.com/user-attachments/assets/abf5380e-2831-4761-97c0-e7c3385067a6" />
+
 
 ### Enclosure Design
 
-![FocusDock Enclosure](images/focusdock-enclosure.png)
+
 
 ### Final Assembly
 
-![FocusDock Assembly](images/focusdock-assembly.png)
+
 
 ---
 
