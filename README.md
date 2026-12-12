@@ -8,20 +8,18 @@ FocusDock is a standalone productivity device designed around the Pomodoro techn
 
 Instead of relying on a phone or computer to manage focus sessions, FocusDock provides a dedicated physical interface. Users can interact with the timer through two mechanical switches and a rotary encoder, while a TFT display provides session information and visual feedback.
 
-The project combines custom PCB design in KiCad, enclosure design in SOLIDWORKS, and embedded firmware development using Arduino C++.
+The project combines custom PCB design in KiCad, enclosure design in SOLIDWORKS, and embedded firmware using Arduino C++.
 
 ## Renders
+
+### Assembly
+<img width="1155" height="930" alt="image" src="https://github.com/user-attachments/assets/79c70274-a3ec-4d31-a80b-eb1c41c6b8d7" />
 
 ### Schematic
 <img width="1476" height="767" alt="Screenshot 2026-12-11 125143" src="https://github.com/user-attachments/assets/58906d32-7fae-4bc0-9067-e49e310536af" />
 
-
 ### PCB Design
 <img width="1227" height="807" alt="image" src="https://github.com/user-attachments/assets/abf5380e-2831-4761-97c0-e7c3385067a6" />
-
-
-### Assembly
-<img width="1155" height="930" alt="image" src="https://github.com/user-attachments/assets/79c70274-a3ec-4d31-a80b-eb1c41c6b8d7" />
 
 ---
 
