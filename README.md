@@ -23,8 +23,6 @@ The project combines custom PCB design in KiCad, enclosure design in SOLIDWORKS,
 ### Assembly
 <img width="1155" height="930" alt="image" src="https://github.com/user-attachments/assets/79c70274-a3ec-4d31-a80b-eb1c41c6b8d7" />
 
-
-
 ---
 
 ## Features
@@ -61,45 +59,6 @@ The table below lists the quantities required for FocusDock, rather than the lar
 | Custom PCB | 1 | Custom-designed circuit board | [JLCPCB](https://jlcpcb.com/) |
 | 3D-Printed Enclosure | 1 set | Custom-designed top and bottom enclosure | Custom 3D-print |
 | Rotary Encoder Knob | 1 | EC11-compatible knob, if printed separately | Custom 3D-print |
-
-
-
-## PCB Design
-
-The PCB is designed in KiCad and serves as the central connection point for the XIAO ESP32-C3, display, mechanical switches, rotary encoder, and buzzer.
-
-The design is intended to keep wiring organized and minimize unnecessary connections between individual components.
-
-### PCB Layout
-
-![FocusDock PCB Layout](images/focusdock-pcb.png)
-
-### Schematic
-
-![FocusDock Schematic](images/focusdock-schematic.png)
-
----
-
-## Display Connections
-
-The TFT display uses an SPI interface.
-
-The following connections describe the intended display wiring. Final GPIO assignments should match the PCB layout and firmware configuration.
-
-| TFT Pin | Connection |
-|---|---|
-| GND | GND |
-| VCC | 3.3V |
-| SCL | SPI Clock (SCK) |
-| SDA | SPI Data (MOSI) |
-| RST | 3.3V |
-| DC | Configured GPIO |
-| CS | Configured GPIO |
-| BL | GND |
-
-The BL pin on the selected display configuration is active-low. 
-
----
 
 ## Firmware
 
@@ -150,56 +109,8 @@ It is designed in SOLIDWORKS and manufactured using FDM 3D printing.
 - Dedicated mounting points for the PCB.
 - Openings for the TFT display, switches, and rotary encoder.
 
-### CAD Renders
 
-![FocusDock Enclosure](images/focusdock-enclosure.png)
 
-### Completed Assembly
-
-![FocusDock Assembly](images/focusdock-assembly.png)
-
----
-
-## Repository Structure
-
-```text
-FocusDock/
-│
-├── CAD/
-│   ├── FocusDock.step
-│   └── Source/
-│
-├── PCB/
-│   ├── FocusDock.kicad_pro
-│   ├── FocusDock.kicad_sch
-│   ├── FocusDock.kicad_pcb
-│   └── BOM.csv
-│
-├── Firmware/
-│   └── FocusDock.ino
-│
-├── images/
-│   ├── focusdock-pcb.png
-│   ├── focusdock-schematic.png
-│   ├── focusdock-enclosure.png
-│   └── focusdock-assembly.png
-│
-└── README.md
-```
-
----
-
-## Project Status
-
-**Status: In Development**
-
-FocusDock is currently under development.
-
-The project involves custom PCB design, enclosure modelling, component integration, and firmware development.
-
-Hardware testing, firmware validation, and final assembly will be documented as the project progresses.
-
----
 
 ## Acknowledgements
 
