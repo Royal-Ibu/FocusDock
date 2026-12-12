@@ -58,7 +58,7 @@ The table below lists the quantities required for FocusDock, rather than the lar
 | M3 Screws | 4 | M3 × 16mm enclosure mounting screws | [Sayal Electronics](https://secure.sayal.com/STORE4/prodetails.php?SKU=274780) |
 | Custom PCB | 1 | Custom-designed circuit board | [JLCPCB](https://jlcpcb.com/) |
 | 3D-Printed Enclosure | 1 set | Custom-designed top and bottom enclosure | Custom 3D-print |
-| Rotary Encoder Knob | 1 | EC11-compatible knob, if printed separately | Custom 3D-print |
+| Rotary Encoder Knob | 1 | EC11-compatible knob| Custom 3D-print |
 
 ## Firmware
 
