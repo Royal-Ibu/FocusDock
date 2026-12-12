@@ -20,11 +20,8 @@ The project combines custom PCB design in KiCad, enclosure design in SOLIDWORKS,
 <img width="1227" height="807" alt="image" src="https://github.com/user-attachments/assets/abf5380e-2831-4761-97c0-e7c3385067a6" />
 
 
-### Enclosure Design
-
-
-
-### Final Assembly
+### Assembly
+<img width="1155" height="930" alt="image" src="https://github.com/user-attachments/assets/79c70274-a3ec-4d31-a80b-eb1c41c6b8d7" />
 
 
 
